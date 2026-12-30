@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:0e75b6&height=220&section=header&text=Atikul%20Islam%20Sajib&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%C2%B7%20Research%20Assistant&descSize=18&descAlignY=58" width="100%" alt="Atikul Islam Sajib, Machine Learning Engineer and Research Assistant" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+efficient+and+interpretable+AI;Transformers+%C2%B7+Vision-Language+%C2%B7+XAI;From+research+idea+to+deployed+model" alt="Building efficient and interpretable AI" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+efficient+and+interpretable+AI;Now+learning+Agentic+AI+%F0%9F%A4%96;Transformers+%C2%B7+Vision-Language+%C2%B7+XAI;From+research+idea+to+deployed+model" alt="Building efficient and interpretable AI" />
 
 <br/>
 
@@ -27,7 +27,44 @@ class AtikulIslamSajib:
     roles     = ["Machine Learning Engineer", "Research Assistant"]
     expertise = ["ML Theory & Algorithms", "Bioinformatics", "Computer Systems"]
     exploring = ["Efficient Transformers", "Vision-Language Models", "Explainable AI"]
+    learning  = "Agentic AI"
 ```
+
+---
+
+## 🤖 Currently Learning: Agentic AI
+
+> [!NOTE]
+> My next frontier: moving from models that **answer** to systems that **plan, act and check their own work**.
+
+```mermaid
+flowchart LR
+    G([🎯 Goal]) --> P[🧠 Plan]
+    P --> A[🛠️ Act with tools]
+    A --> O[👀 Observe]
+    O --> R{✅ Good enough?}
+    R -- No --> P
+    R -- Yes --> D([🚀 Deliver])
+    M[(💾 Memory)] <--> P
+
+    classDef core fill:#0e75b6,stroke:#58a6ff,color:#ffffff
+    classDef edge fill:#203a43,stroke:#58a6ff,color:#ffffff
+    class P,A,O,R core
+    class G,D,M edge
+```
+
+<details>
+<summary><b>🗺️ My learning roadmap (click to expand)</b></summary>
+<br/>
+
+- [ ] Tool use and function calling
+- [ ] Planning and reasoning patterns (ReAct, reflection)
+- [ ] Agent memory and retrieval (RAG)
+- [ ] Multi-agent orchestration
+- [ ] Model Context Protocol (MCP)
+- [ ] Evaluation, guardrails and safety
+
+</details>
 
 ---
 
@@ -39,6 +76,23 @@ class AtikulIslamSajib:
 | 🧩 | **Foundation & Vision-Language Models** | Building them from scratch in PyTorch |
 | 🔍 | **Explainability** | Making modern AI models interpretable |
 | 🧬 | **AI for Science** | Bioinformatics and scientific data modeling |
+
+---
+
+## 🧭 The Big Picture
+
+```mermaid
+flowchart LR
+    A[📐 ML Theory] --> B[🔁 Deep Learning]
+    B --> C[🖼️ Multimodal AI]
+    C --> D[🔍 Explainable AI]
+    D --> E[🤖 Agentic AI]
+
+    classDef done fill:#203a43,stroke:#58a6ff,color:#ffffff
+    classDef now fill:#0e75b6,stroke:#ffffff,color:#ffffff,stroke-width:3px
+    class A,B,C,D done
+    class E now
+```
 
 ---
 
