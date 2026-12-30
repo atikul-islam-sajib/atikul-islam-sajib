@@ -1,161 +1,107 @@
-![banner](https://newsroom.arm.com/wp-content/uploads/2020/11/ai_render.jpg)
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm <b>Atikul Islam Sajib</b></h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:0e75b6&height=220&section=header&text=Atikul%20Islam%20Sajib&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%C2%B7%20Research%20Assistant&descSize=18&descAlignY=58" width="100%" alt="Atikul Islam Sajib, Machine Learning Engineer and Research Assistant" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+efficient+and+interpretable+AI;Transformers+%C2%B7+Vision-Language+%C2%B7+XAI;From+research+idea+to+deployed+model" alt="Building efficient and interpretable AI" />
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDNhMiAyIDAgMSAwIDAgNCAyIDIgMCAwIDAgMC00ek0yLjUgOWgzdjEyaC0zek05IDloMi45djEuN2MuNi0xIDEuOC0yIDMuNy0yIDMuMSAwIDQuNCAyIDQuNCA1LjNWMjFoLTN2LTYuM2MwLTEuNy0uMy0zLTIuMS0zcy0yLjkgMS4zLTIuOSAzLjFWMjFIOXoiLz48L3N2Zz4=)](https://linkedin.com/in/atikul-islam-sajib-351b03261/)
+[![Email](https://img.shields.io/badge/Email-Say_hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:atikulislamsajib137@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/4917685993564)
+![Profile views](https://komarev.com/ghpvc/?username=atikul-islam-sajib&label=Profile%20views&color=0e75b6&style=for-the-badge)
+
+</div>
+
+---
+
+## 👋 About Me
+
+I'm a **Machine Learning Engineer** and **Research Assistant** with **6+ years of experience**, currently pursuing advanced studies in **Computer Science** in **Germany** 🇩🇪. I hold a **B.Sc. in Computer Science and Engineering** from **United International University**, Bangladesh.
+
+I care about one question: **how do we make powerful AI models efficient and understandable?**
+
+```python
+class AtikulIslamSajib:
+    location  = "Germany"
+    roles     = ["Machine Learning Engineer", "Research Assistant"]
+    expertise = ["ML Theory & Algorithms", "Bioinformatics", "Computer Systems"]
+    exploring = ["Efficient Transformers", "Vision-Language Models", "Explainable AI"]
+```
+
+---
+
+## 🚀 Research Focus
+
+| | Area | What I'm working towards |
+|:-:|:--|:--|
+| ⚡ | **Efficient Transformers** | Leaner architectures for multimodal understanding |
+| 🧩 | **Foundation & Vision-Language Models** | Building them from scratch in PyTorch |
+| 🔍 | **Explainability** | Making modern AI models interpretable |
+| 🧬 | **AI for Science** | Bioinformatics and scientific data modeling |
+
+---
+
+## 💼 Experience
+
+| Role | Organization | Highlights |
+|:--|:--|:--|
+| **Machine Learning Engineer** *(Part-Time)* | **Siemens AG**, Berlin | Predictive maintenance and industrial automation: model reliability, multimodal data integration, scalable deployment |
+| **Machine Learning Engineer** | **Againsoft**, Bangladesh | Scalable ML pipelines for financial analytics and automation, improving prediction accuracy and efficiency |
+| **Research Assistant** | **PTB**, Germany | AI-based sensor fusion, precision measurement, time-series modeling for metrology |
+| **Research Assistant** | **HWR Berlin** | Explainable AI, deep learning interpretability, multimodal model optimization |
+| **Research Assistant** | **TU Berlin** | Transformer architectures for vision-language and multimodal learning |
+| **Research Assistant** | **Fraunhofer Institute**, Germany | Cloud deployment, model compression, real-time inference |
+
+<!--
+## 🌟 Featured Projects
+Remove these comment markers once you've filled this in with real repositories.
+
+| Project | What it does | Stack |
+|:--|:--|:--|
+| [Name](https://github.com/atikul-islam-sajib/REPO) | One line: problem solved + measurable result | PyTorch |
+-->
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
-  <h3>🌍 Machine Learning Engineer | Research Assistant | AI Innovator</h3>
-  <p>Advancing <b>Computer Science</b> research and innovation through <b>Machine Learning</b> and <b>Artificial Intelligence</b>.</p>
+
+<img src="https://skillicons.dev/icons?i=py,java,bash,pytorch,tensorflow,sklearn,fastapi,flask,docker,aws,azure,mysql&perline=6" alt="Python, Java, Bash, PyTorch, TensorFlow, scikit-learn, FastAPI, Flask, Docker, AWS, Azure, MySQL" />
+
+<br/><br/>
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Model Versioning](https://img.shields.io/badge/Model_Versioning-555555?style=flat-square)
+
+</div>
+
+**Architectures:** CNN · RNN · Transformer · ViT · GAN · GPT · LLaMA 3 · Gemma
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=atikul-islam-sajib&theme=github_dark" width="100%" alt="GitHub profile summary" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=atikul-islam-sajib&theme=github_dark" height="180" alt="Repositories per language" />
+<img src="https://streak-stats.demolab.com/?user=atikul-islam-sajib&theme=github-dark-blue&hide_border=true" height="180" alt="GitHub streak" />
+
 </div>
 
 ---
 
 <div align="center">
-  <p>
-    I am currently pursuing advanced studies in <b>Computer Science</b> as an international student in <b>Germany</b>.  
-    I hold a <b>B.Sc. in Computer Science and Engineering (CSE)</b> from <b>United International University (UIU)</b>, Bangladesh.
-  </p>
 
-  <p>
-    My expertise lies in <b>Machine Learning Theory and Algorithms</b>, <b>Bioinformatics</b>, and <b>Computer Systems</b>.  
-    I am deeply passionate about developing efficient and interpretable algorithms that expand the frontiers of modern AI.
-  </p>
+### 🤝 Open to research collaborations and interesting ML problems
 
-  <p>
-    With <b>6+ years of experience</b> as a <b>Machine Learning Engineer</b> and <b>Research Assistant</b>,  
-    I specialize in designing and implementing advanced models that drive data-driven decision-making across academic and industrial domains.
-  </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:0e75b6&height=100&section=footer" width="100%" alt="" />
+
 </div>
-
----
-
-<h2 align="center">💼 Professional Experience</h2>
-
-<table align="center">
-  <tr>
-    <td><b>Machine Learning Engineer (Part-Time)</b></td>
-    <td>Siemens AG, Berlin, Germany</td>
-  </tr>
-  <tr>
-    <td colspan="2"><i>Applied AI for predictive maintenance and industrial automation — focused on model reliability, multimodal data integration, and scalable deployment.</i></td>
-  </tr>
-  <tr>
-    <td><b>Machine Learning Engineer</b></td>
-    <td>Againsoft, Bangladesh</td>
-  </tr>
-  <tr>
-    <td colspan="2"><i>Developed and deployed scalable ML pipelines for financial analytics and automation, enhancing prediction accuracy and model efficiency.</i></td>
-  </tr>
-  <tr>
-    <td><b>Research Assistant</b></td>
-    <td>Physikalisch-Technische Bundesanstalt (PTB), Germany</td>
-  </tr>
-  <tr>
-    <td colspan="2"><i>Contributed to AI-based sensor fusion, precision measurement, and time-series signal modeling for metrological applications.</i></td>
-  </tr>
-  <tr>
-    <td><b>Research Assistant</b></td>
-    <td>Hochschule für Wirtschaft und Recht Berlin (HWR Berlin)</td>
-  </tr>
-  <tr>
-    <td colspan="2"><i>Focused on Explainable AI (XAI), deep learning interpretability, and multimodal model optimization for research projects.</i></td>
-  </tr>
-  <tr>
-    <td><b>Research Assistant</b></td>
-    <td>Technische Universität Berlin (TU Berlin)</td>
-  </tr>
-  <tr>
-    <td colspan="2"><i>Worked on Transformer-based architectures for vision-language integration and multimodal learning systems.</i></td>
-  </tr>
-  <tr>
-    <td><b>Research Assistant</b></td>
-    <td>Fraunhofer Institute, Germany</td>
-  </tr>
-  <tr>
-    <td colspan="2"><i>Contributed to industrial AI systems research, focusing on cloud-based deployment, model compression, and real-time inference.</i></td>
-  </tr>
-</table>
-
----
-
-<h2 align="center">🧠 Research & Technical Expertise</h2>
-
-<div align="center">
-  <p>
-    <b>Core Domains:</b> Machine Learning Theory, Deep Learning, Multimodal AI, Bioinformatics, Explainable AI (XAI)  
-    <br>
-    <b>Key Architectures:</b> CNN, RNN, Transformer, ViT, GAN, GPT, LLaMA3, Gemma  
-    <br>
-    <b>Frameworks & Tools:</b> PyTorch, TensorFlow, Scikit-learn, MLFlow, DVC, Docker, FastAPI, Flask  
-    <br>
-    <b>Cloud & MLOps:</b> AWS, Azure, Docker, Model Versioning, CI/CD Pipelines  
-    <br>
-    <b>Programming:</b> Python, Java, SQL, Bash  
-  </p>
-</div>
-
----
-
-<h2 align="center">🚀 Research Interests</h2>
-
-<div align="center">
-  <ul align="center">
-    <li>Designing <b>efficient Transformer architectures</b> for multimodal understanding</li>
-    <li>Developing <b>foundation models</b> and <b>vision-language systems</b> from scratch using PyTorch</li>
-    <li>Improving <b>explainability and interpretability</b> in modern AI models</li>
-    <li>Applying <b>AI in Bioinformatics</b> and scientific data modeling</li>
-  </ul>
-</div>
-
----
-
-<h2 align="center">🛠️ Languages & Tools</h2>
-
-<p align="center"> 
-  <a href="https://aws.amazon.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://azure.microsoft.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" width="40" height="40"/></a>
-  <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://pandas.pydata.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/></a>
-  <a href="https://pytorch.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40" height="40"/></a>
-  <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40"/></a>
-  <a href="https://www.tensorflow.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40" height="40"/></a>
-</p>
-
----
-
-<h2 align="center">🌐 Connect with Me</h2>
-
-<p align="center">
-  <a href="https://linkedin.com/in/atikul-islam-sajib-351b03261/overlay/about-this-profile/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="35" width="45" alt="LinkedIn"/>
-  </a>
-  <a href="https://wa.me/+4917685993564" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" height="35" width="45" alt="WhatsApp"/>
-  </a>
-  <a href="mailto:atikulislamsajib137@gmail.com" target="_blank">
-    <img src="https://i.pinimg.com/564x/61/28/d9/6128d9de487f77ae4370513f7d94f123.jpg" height="35" width="45" alt="Email"/>
-  </a>
-</p>
-
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=atikul-islam-sajib&label=Profile%20views&color=0e75b6&style=flat" alt="atikul-islam-sajib" /> 
-</p>
-
----
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=atikul-islam-sajib&show_icons=true&locale=en&layout=compact&theme=vision-friendly-dark" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=atikul-islam-sajib&show_icons=true&locale=en&theme=vision-friendly-dark" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=atikul-islam-sajib&theme=vision-friendly-dark" alt="GitHub Streak"/>
-</p>
